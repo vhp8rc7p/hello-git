@@ -1,0 +1,3 @@
+[submodule "git-module"]
+	path = git-module
+	url = https://github.com/vhp8rc7p/git-module.git
